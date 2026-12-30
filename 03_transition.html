@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>transition</title>
+    <style>
+      div img {
+        width: 200px;
+        opacity: 0.5;
+        /* transition-property: width, opacity;
+        transition-duration: 0.2s;
+        transition-delay: 0;
+        transition-timing-function: cubic-bezier(0.62, 0.13, 0.22, 1.08);
+        
+        transition: all 0.2s 0s cubic-bezier(0.62, 0.13, 0.22, 1.08); */
+        /* 순역(하나만 적으면), 역방향(두 번 적으면) */
+        transition: 0.1s 0s cubic-bezier(0.62, 0.13, 0.22, 1.08);
+      }
+
+      div:hover img {
+        width: 400px;
+        opacity: 1;
+        /* 순방향 */
+        transition: 0.5s 0s cubic-bezier(0.62, 0.13, 0.22, 1.08);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <img src="imgs/sample1.jpg" alt="" />
+    </div>
+  </body>
+</html>
